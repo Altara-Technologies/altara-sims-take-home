@@ -1,0 +1,8 @@
+run_id,split,left,right,top,on_s,off_s
+left,calibration,1,0,0,5.0,305.0
+right,calibration,0,1,0,3.5,303.0
+top,calibration,0,0,1,2.5,302.5
+left_right,prediction,1,1,0,5.5,305.5
+left_top,prediction,1,0,1,3.0,303.0
+right_top,prediction,0,1,1,3.5,303.5
+all,prediction,1,1,1,4.5,304.5
